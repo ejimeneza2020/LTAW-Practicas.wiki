@@ -2,7 +2,6 @@
 
 Bienvenido/a a la documentación oficial de prácticas del Laboratorio de Tecnologías Audiovisuales en la Web (LTAW), del Grado en Ingeniería de Sistemas Audiovisuales y Multimedia (URJC). Aquí encontrarás información estructurada sobre mi progreso en la asignatura, así como recursos útiles para entender mejor cada uno de los ejercicios.
 
-![Portada Wiki](../P0/wiki/portada.png)
 
 ---
 
@@ -45,17 +44,11 @@ A continuación, detallo las características técnicas del entorno que utilizo 
 
 > Aquí se irá enlazando cada documentación a medida que se complete cada práctica.
 
-- [P0 - Wiki Inicial](https://github.com/tu_usuario/LTAW-Practicas/wiki)
-- [P1 - HTML y CSS](https://github.com/tu_usuario/LTAW-Practicas/wiki/P1)
-- P2 - JavaScript y DOM
-- P3 - Formularios
-- P4 - AJAX y APIs
-- P5 - Servidor con Node.js
-- P6 - Django básico
-- P7 - BBDD en Django
-- P8 - WebSockets
-- P9 - WebRTC
-- P10 - Proyecto final
+- [P0 - Práctica 0: Herramientas](https://github.com/tu_usuario/LTAW-Practicas/wiki)
+- [P1 - Práctica 1: Node.js. Tienda básica](https://github.com/ejimeneza2020/LTAW-Practicas/P1)
+- [P2 - Práctica 2: Interacción cliente-servidor. Tienda mejorada]()
+- [P3 - Práctica 3: Websockets: Chat]()
+- [P4 - Práctica 4: Electron: Home Chat]()
 
 ---
 
